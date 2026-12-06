@@ -2,7 +2,7 @@
     "clientes": [
         {
             "cpf": "12345678900",
-            "nome": "Alfredo Pinto",
+            "nome": "Carlos Eduardo Silva",
             "dataNasc": "10-05-1999",
             "tel": "22999998888",
             "parcelas": [
@@ -13,7 +13,7 @@
         },
         {
             "cpf": "11122233344",
-            "nome": "Robervaldo Santos",
+            "nome": "Mariana Costa Ferreira",
             "dataNasc": "26-08-1984",
             "tel": "22977775555",
             "parcelas": [
@@ -22,7 +22,7 @@
         },
         {
             "cpf": "33344455566",
-            "nome": "Jacinto Leite Aquino",
+            "nome": "Roberto Almeida Santos",
             "dataNasc": "01-04-1970",
             "tel": "22988887777",
             "parcelas": [
@@ -34,7 +34,7 @@
         },
         {
             "cpf": "99988877766",
-            "nome": "Astolfo Boaventura",
+            "nome": "Fernando Henrique Oliveira",
             "dataNasc": "12-12-1955",
             "tel": "22966664444",
             "parcelas": [
@@ -45,7 +45,7 @@
         },
         {
             "cpf": "55566677788",
-            "nome": "Dona Marocas",
+            "nome": "Helena Souza Lima",
             "dataNasc": "28-02-1960",
             "tel": "22955553333",
             "parcelas": [
@@ -56,7 +56,7 @@
         },
         {
             "cpf": "00011122233",
-            "nome": "Zeca Urubu",
+            "nome": "Lucas Almeida Silva",
             "dataNasc": "13-08-1992",
             "tel": "22944442222",
             "parcelas": [
